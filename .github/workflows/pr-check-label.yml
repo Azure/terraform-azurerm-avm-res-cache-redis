@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   rerun-pr-check:
-    uses: Azure/azure-verified-modules-tools/.github/workflows/pr-check-label-rerun.yml@23cfc981167157e2b8ef8f5a89c5ea0b0eaf5869
+    uses: Azure/azure-verified-modules-tools/.github/workflows/pr-check-label-rerun.yml@d61154016906f5bb6602e1226aea748acda32a8d
     with:
-      tools-ref: '23cfc981167157e2b8ef8f5a89c5ea0b0eaf5869'
+      tools-ref: 'd61154016906f5bb6602e1226aea748acda32a8d'
       observer-workflow-path: '.github/workflows/pr-check-label-observer.yml'
